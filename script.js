@@ -180,8 +180,8 @@ function capitalize(s){ return s.charAt(0).toUpperCase() + s.slice(1); }
 function getStartDate(){
   const today = new Date();
   today.setHours(0,0,0,0);
-  let start = new Date(today.getFullYear(), 6, 1);
-  if (start < today) start = new Date(today.getFullYear()+1, 6, 1);
+  let start = new Date(today.getFullYear(), 8, 1);
+  if (start < today) start = new Date(today.getFullYear()+1, 8, 1);
   return start;
 }
 
