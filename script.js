@@ -2,9 +2,9 @@
    Date Invitation — logic
    ========================================================================== */
 
-const BOT_TOKEN = "8752915536:AAFgTTqYKr_N43jo9O4sc9cf-KtxC4lt0g4";   
+const BOT_TOKEN = "9246664717:AAEfrJtSUz1VbPj4-3uArQODWUo_nZMaRUY";   
 const CHAT_ID   = "803869840"; 
-const BOT_API   = `https://api.telegram.org/bot8752915536:AAFgTTqYKr_N43jo9O4sc9cf-KtxC4lt0g4/sendMessage`;
+const BOT_API   = `https://api.telegram.org/9246664717:AAEfrJtSUz1VbPj4-3uArQODWUo_nZMaRUY/sendMessage`;
 
 /* ---- state ---------------------------------------------------------- */
 const state = {
@@ -180,8 +180,8 @@ function capitalize(s){ return s.charAt(0).toUpperCase() + s.slice(1); }
 function getStartDate(){
   const today = new Date();
   today.setHours(0,0,0,0);
-  let start = new Date(today.getFullYear(), 11, 1);
-  if (start < today) start = new Date(today.getFullYear()+1, 11, 1);
+  let start = new Date(today.getFullYear(), 11, 14);
+  if (start < today) start = new Date(today.getFullYear()+1, 11, 14);
   return start;
 }
 
