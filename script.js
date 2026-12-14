@@ -4,7 +4,7 @@
 
 const BOT_TOKEN = "9246664717:AAEfrJtSUz1VbPj4-3uArQODWUo_nZMaRUY";   
 const CHAT_ID   = "803869840"; 
-const BOT_API   = `https://api.telegram.org/9246664717:AAEfrJtSUz1VbPj4-3uArQODWUo_nZMaRUY/sendMessage`;
+const BOT_API   = `https://api.telegram.org/bot9246664717:AAEfrJtSUz1VbPj4-3uArQODWUo_nZMaRUY/sendMessage`;
 
 /* ---- state ---------------------------------------------------------- */
 const state = {
